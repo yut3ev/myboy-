@@ -1,0 +1,11 @@
+requests>=2.31
+beautifulsoup4>=4.12
+tldextract>=3.5
+lxml>=4.9
+urllib3>=2.0
+customtkinter>=5.2
+
+# Optional — only needed for recon_engine.modules.favicon Shodan/FOFA-style
+# hashing. Everything else in recon_engine works without it (favicon module
+# degrades gracefully to MD5/SHA1-only if mmh3 isn't installed).
+mmh3>=4.0
